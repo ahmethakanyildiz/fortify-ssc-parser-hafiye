@@ -1,0 +1,83 @@
+[
+	[
+		{
+			"type": "template",
+			"title": "Issue Details",
+			"templateId": "TITLEBOX",
+			"items": [
+				{
+					"type": "template",
+					"title": "File",
+					"key": "fullFileName",
+					"templateId": "SIMPLE",
+					"dataType": "string"
+				},
+				{
+					"type": "template",
+					"title": "Snippet",
+					"key": "customAttributes.snippet",
+					"templateId": "COLLAPSE",
+					"dataType": "string"
+				},
+				{
+					"type": "template",
+					"title": "Category",
+					"key": "customAttributes.categoryAndSubCategory",
+					"templateId": "SIMPLE",
+					"dataType": "string"
+				},
+				{
+					"type": "template",
+					"title": "Priority",
+					"key": "friority",
+					"templateId": "SIMPLE",
+					"dataType": "string"
+				},
+				{
+					"type": "template",
+					"title": "Tool Name",
+					"key": "customAttributes.toolName",
+					"templateId": "SIMPLE",
+					"dataType": "string"
+				}
+			]
+		}
+	],
+	[
+		{
+			"type": "template",
+			"title": "Description",
+			"key": "brief",
+			"templateId": "COLLAPSE",
+			"dataType": "string"
+		}
+	],
+	[
+		{
+			"type": "template",
+			"title": "Additional Information",
+			"templateId": "TITLEBOX",
+			"dataType": "string",
+			"items": [
+				{
+					"type": "template",
+					"key": "customAttributes.help",
+					"templateId": "COLLAPSE",
+					"dataType": "string"
+				},
+				{
+					"type": "template",
+					"key": "customAttributes.helpUri",
+					"templateId": "SIMPLE",
+					"dataType": "string"
+				},
+				{
+					"type": "template",
+					"key": "customAttributes.tags",
+					"templateId": "COLLAPSE",
+					"dataType": "string"
+				}
+			]
+		}
+	]
+]
